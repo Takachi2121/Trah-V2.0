@@ -1,0 +1,127 @@
+.reason-back {
+    position: relative;
+    z-index: 2;
+    background-image:
+      linear-gradient(to bottom, rgba(27, 27, 34, 0.8), rgba(21, 21, 25, 0.8)),
+      url('../../img/background.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 10px;
+    border-top: 1px solid #F2CD5C;
+}
+
+.kartu-width{
+    flex: auto;
+    width: 27.6%;
+}
+
+.kartu-reason{
+    border: none;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background: linear-gradient(to top, rgba(27, 27, 34, 1) 0%, rgba(21, 21, 25, 1) 100%);
+}
+
+
+.kartu-reason .card-header {
+    height: 279px;
+    flex: 0 0 279px;
+    display: flex;
+    justify-content: center;
+    border: none;
+    position: relative; /* untuk posisi pseudo-element */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.kartu-reason .card-body{
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    flex: 1 1 auto;
+    overflow-y: auto;
+    border-bottom: 1px solid #F2CD5C;
+}
+
+.kartu-reason img{
+    width: 134.75px;
+    border-radius: 10px;
+    height: 129.94px;
+    margin: auto;
+    color: #F2CD5C;
+}
+
+.kartu-reason .img-card{
+    width: 100%;
+    display: flex;
+    overflow: hidden;
+    margin: auto;
+    height: 90%;
+    border-top: 1px solid #F2CD5C;
+    position: relative;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background: linear-gradient(to bottom, #1B1B22 100%, #151519 0%);
+}
+
+/* Tablet (≤ 992px) */
+@media (max-width: 992px) {
+  .kartu-width {
+    width: 45%; /* 2 kartu per baris */
+    margin-bottom: 1rem;
+  }
+
+  .kartu-reason .card-header {
+    height: 220px;
+    width: 100%;
+  }
+
+  .kartu-reason img {
+    width: 110px;
+    height: auto;
+  }
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+  .kartu-width {
+    width: 100%; /* 1 kartu per baris */
+  }
+
+  .kartu-reason .card-header {
+    height: 200px;
+    width: 100%;
+  }
+
+  .kartu-reason img {
+    width: 100px;
+    height: auto;
+  }
+}
+
+/* Extra Small Devices (≤ 400px) */
+@media (max-width: 400px) {
+  .kartu-reason img {
+    width: 90px;
+    height: auto;
+  }
+
+  .kartu-reason .card-header {
+    height: 180px;
+  }
+}
+
+/* Extra Extra Small Devices (≤ 320px) */
+@media (max-width: 320px) {
+  .kartu-reason img {
+    width: 80px;
+  }
+
+  .kartu-reason .card-header {
+    height: 160px;
+  }
+
+  .kartu-width {
+    padding: 0 0.5rem;
+  }
+}
