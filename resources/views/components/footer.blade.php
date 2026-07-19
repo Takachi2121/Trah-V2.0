@@ -42,7 +42,7 @@
                 </h4>
                 <ul class="list-unstyled ps-4">
                     <li class="mb-4">
-                        <a href="https://nab.trah.co.id/" target="_blank" class="text-white text-decoration-none text-white-50">Ndalem Andaru Banteng</a>
+                        <a href="https://nab.andre-production.com/" target="_blank" class="text-white text-decoration-none text-white-50">Ndalem Andaru Banteng</a>
                     </li>
                 </ul>
                 <h4 class="text-white mb-4">
@@ -58,7 +58,7 @@
                 </h4>
                 <ul class="list-unstyled ps-4">
                     <li class="mb-4">
-                        <a href="https://rumahgue.id" class="text-white text-decoration-none text-white-50">Rumah Gue</a>
+                        <a href="https://rumahgue.andre-production.com" class="text-white text-decoration-none text-white-50">Rumah Gue</a>
                     </li>
                 </ul>
             </div>
