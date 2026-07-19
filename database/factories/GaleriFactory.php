@@ -15,14 +15,26 @@ class GaleriFactory extends Factory
      * @return array<string, mixed>
      */
     public function definition(): array
-    {
-        $images = ['rumah1.jpg', 'rumah2.jpg', 'rumah3.png'];
-
-        return [
-            'judul' => fake()->sentence(),
-            'deskripsi' => fake()->paragraph(),
-            'type' => fake()->randomElement(['trah', 'rumahgue']),
-            'gambar' => fake()->randomElement($images),
-        ];
-    }
+{
+    return fake()->unique()->randomElement([
+        [
+            'judul' => 'Rumah Keluarga Besar Wijaya',
+            'deskripsi' => 'Rumah utama yang menjadi tempat berkumpul seluruh anggota keluarga besar pada acara penting.',
+            'type' => 'trah',
+            'gambar' => 'rumah1.jpg',
+        ],
+        [
+            'judul' => 'Rumah Pak Budi',
+            'deskripsi' => 'Hunian keluarga yang nyaman dengan suasana lingkungan yang tenang dan asri.',
+            'type' => 'rumahgue',
+            'gambar' => 'rumah2.jpg',
+        ],
+        [
+            'judul' => 'Rumah Trah Santoso',
+            'deskripsi' => 'Tempat silaturahmi keluarga besar yang rutin digunakan untuk pertemuan tahunan.',
+            'type' => 'trah',
+            'gambar' => 'rumah3.png',
+        ],
+    ]);
+}
 }

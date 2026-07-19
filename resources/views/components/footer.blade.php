@@ -65,6 +65,6 @@
         </div>
     </div>
     <div class="text-center bg-black py-3 text-white-50 mt-4 position-relative z-3">
-        <p class="m-0">Copyright &copy; {{ date('Y', time()) }} <span><span class="point-text">Trah Properti Indo.</span> All rights reserved.</p>
+        <p class="m-0">Copyright &copy; {{ date('Y', time()) }} <span><span class="point-text">Andre Production.</span> All rights reserved.</p>
     </div>
 </footer>

@@ -13,6 +13,23 @@ class GaleriSeeder extends Seeder
      */
     public function run(): void
     {
-        Galeri::factory()->count(10)->create();
+        Galeri::create([
+            'judul' => 'Rumah Keluarga Besar Wijaya',
+            'deskripsi' => 'Rumah utama yang menjadi tempat berkumpul seluruh anggota keluarga besar pada acara penting.',
+            'type' => 'trah',
+            'gambar' => 'rumah1.jpg',
+        ]);
+        Galeri::create([
+            'judul' => 'Rumah Pak Budi',
+            'deskripsi' => 'Hunian keluarga yang nyaman dengan suasana lingkungan yang tenang dan asri.',
+            'type' => 'rumahgue',
+            'gambar' => 'rumah2.jpg',
+        ]);
+        Galeri::create([
+            'judul' => 'Rumah Trah Santoso',
+            'deskripsi' => 'Tempat silaturahmi keluarga besar yang rutin digunakan untuk pertemuan tahunan.',
+            'type' => 'trah',
+            'gambar' => 'rumah3.png',
+        ]);
     }
 }

@@ -24,7 +24,9 @@
                     <span class="fade-static">Anda.</span>
                 </h1>
                 <p class="text-center text-white-50 fs-5 fw-light">Properti dengan desain menawan ini menawarkan <span class="point-text"> hunian mewah</span> yang pastinya<br>akan memikat siapa pun, bahkan <span class="point-text">pembeli paling selektif</span> sekalipun.</p>
-                <div class="cta-wrapper mt-4">
+                <p class="text-center text-white-50 fs-5 fw-light">(Pada saat itu saya sedang membantu <span class="point-text"> Trah Propertindo</span> untuk membuatkan sebuah website <span class="point-text">Company Profile)</span>.</p>
+                <p class="text-center text-white-50 fs-5 fw-light">(Nomor yang tertera adalah nomor seseorang yang saya bantu.)</p>
+                <div class="cta-wrapper mt-1">
                     <a href="https://api.whatsapp.com/send?phone=62895359048761&text=Halo%20kak,%20saya%20mau%20tanya..." target="_blank" class="text-white text-decoration-none align-items-center build-now fs-5 mt-5">
                         Hubungi Kami <i class="fa-solid fa-arrow-right"></i>
                     </a>
